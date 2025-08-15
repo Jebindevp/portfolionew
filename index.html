@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html>
+
+<!-- Mirrored from themewagon.github.io/moonlight/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 09 Aug 2025 11:10:27 GMT -->
+<!-- Added by HTTrack -->
+<meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Jebindevp</title>
+    <!-- 
+Moonlight Template 
+http://www.templatemo.com/tm-512-moonlight
+-->
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="apple-touch-icon" href="apple-touch-icon.html">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-theme.min.css">
+    <link rel="stylesheet" href="css/fontAwesome.css">
+    <link rel="stylesheet" href="css/light-box.css">
+    <link rel="stylesheet" href="css/templatemo-main.css">
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700,800" rel="stylesheet">
+
+    <script src="js/vendor/modernizr-2.8.3-respond-1.4.2.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* Social Icons Container */
+        .fh5co-social-icons {
+            display: flex;
+            justify-content: center;
+            /* center horizontally */
+            align-items: center;
+            /* center vertically */
+            gap: 14px;
+            /* space between icons */
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+        }
+
+        /* Individual Icon Links */
+        .fh5co-social-icons li a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 46px;
+            height: 46px;
+            font-size: 20px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        /* Hover Effects */
+        .fh5co-social-icons li a:hover {
+            transform: scale(1.15);
+        }
+
+        /* Color-Coded Hover */
+        .fh5co-social-icons li:nth-child(1) a:hover {
+            background: #0077b5;
+        }
+
+        /* LinkedIn */
+        .fh5co-social-icons li:nth-child(2) a:hover {
+            background: #333;
+        }
+
+        /* GitHub */
+        .fh5co-social-icons li:nth-child(3) a:hover {
+            background: #d93025;
+        }
+
+        /* Email */
+        .fh5co-social-icons li:nth-child(4) a:hover {
+            background: #12d640;
+        }
+
+        /* Resume */
+
+
+
+
+        .right-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            padding: 8px;
+        }
+
+        .right-image img {
+            display: block;
+            width: 100%;
+            /* responsive */
+            height: auto;
+            max-width: 560px;
+            /* nice cap on large screens */
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+            opacity: 0;
+            transform: translateY(30px) scale(.98);
+            transition: transform .8s cubic-bezier(.2, .6, .2, 1), opacity .6s ease;
+            will-change: transform, opacity;
+        }
+
+        /* when visible -> animate in */
+        .right-image.in-view img {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* optional hover polish */
+        .right-image.in-view img:hover {
+            transform: translateY(-2px) scale(1.01);
+        }
+
+        /* mobile tweaks */
+        @media (max-width: 768px) {
+            .right-image {
+                padding: 12px;
+            }
+
+            .right-image img {
+                max-width: 92%;
+            }
+        }
+
+        /* accessibility: reduce motion */
+        @media (prefers-reduced-motion: reduce) {
+            .right-image img {
+                transition: none;
+                transform: none;
+                opacity: 1;
+            }
+        }
+
+
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1.5rem;
+            padding: 0 1rem;
+        }
+
+        .skill {
+            text-align: center;
+            background: #ffffff0d;
+            padding: 1rem;
+            border-radius: 12px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill i,
+        .skill img {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #ff9800;
+        }
+
+        .skill .tailwind-icon {
+            width: 40px;
+            height: 40px;
+        }
+
+        .skill span {
+            display: block;
+            font-size: 0.9rem;
+            color: #fff;
+        }
+
+        .skill:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Responsive text scaling */
+        @media (max-width: 768px) {
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .skill i,
+            .skill img {
+                font-size: 2rem;
+            }
+        }
+
+
+        /* Contact Section Layout */
+        .contact-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: stretch;
+        }
+
+        /* Map Styling */
+        .map-container {
+            flex: 1;
+            min-height: 400px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Contact Form Styling */
+        #contact {
+            background: #ffffff0d;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        #contact .form-control {
+            margin-bottom: 15px;
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            background: #fff;
+            font-size: 1rem;
+        }
+
+        #contact textarea {
+            resize: none;
+        }
+
+        .btn-send {
+            background-color: #ff9800;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn-send:hover {
+            background-color: #e68900;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-section {
+                flex-direction: column;
+            }
+
+            .map-container {
+                min-height: 300px;
+            }
+        }
+
+
+
+
+        .social-icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-icons a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 60px;
+            height: 60px;
+            font-size: 28px;
+            color: #fff;
+            background-color: #333;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            transform: scale(1.2);
+        }
+
+        .social-icons a.github:hover {
+            background: #333;
+        }
+
+        /* GitHub */
+        .social-icons a.instagram:hover {
+            background: #E1306C;
+        }
+
+        /* Instagram */
+        .social-icons a.gmail:hover {
+            background: #D44638;
+        }
+
+        /* Gmail */
+        .social-icons a.resume:hover {
+            background: #FF9800;
+        }
+
+        /* Resume PDF */
+
+        @media (max-width: 500px) {
+            .social-icons a {
+                width: 45px;
+                height: 45px;
+                font-size: 22px;
+            }
+        }
+
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contact-links a {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 16px;
+            font-size: 16px;
+            color: #fff;
+            background: #333;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .contact-links a:hover {
+            background: #ff9800;
+            transform: scale(1.05);
+        }
+
+        .contact-links a i {
+            font-size: 20px;
+        }
+
+        @media (max-width: 500px) {
+            .contact-links a {
+                font-size: 14px;
+                padding: 10px 14px;
+            }
+
+            .contact-links a i {
+                font-size: 18px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="sequence">
+
+        <div class="seq-preloader">
+            <svg width="39" height="16" viewBox="0 0 39 16" xmlns="http://www.w3.org/2000/svg"
+                class="seq-preload-indicator">
+                <g fill="#F96D38">
+                    <path class="seq-preload-circle seq-preload-circle-1"
+                        d="M3.999 12.012c2.209 0 3.999-1.791 3.999-3.999s-1.79-3.999-3.999-3.999-3.999 1.791-3.999 3.999 1.79 3.999 3.999 3.999z" />
+                    <path class="seq-preload-circle seq-preload-circle-2"
+                        d="M15.996 13.468c3.018 0 5.465-2.447 5.465-5.466 0-3.018-2.447-5.465-5.465-5.465-3.019 0-5.466 2.447-5.466 5.465 0 3.019 2.447 5.466 5.466 5.466z" />
+                    <path class="seq-preload-circle seq-preload-circle-3"
+                        d="M31.322 15.334c4.049 0 7.332-3.282 7.332-7.332 0-4.049-3.282-7.332-7.332-7.332s-7.332 3.283-7.332 7.332c0 4.05 3.283 7.332 7.332 7.332z" />
+                </g>
+            </svg>
+        </div>
+
+    </div>
+
+
+    <nav>
+
+        <ul>
+            <li><a href="#1"><i class="fa fa-home"></i> <em>Home</em></a></li>
+            <li><a href="#2"><i class="fa fa-user"></i> <em>About</em></a></li>
+            <li><a href="#3"><i class="fa fa-pencil"></i> <em>Education</em></a></li>
+            <li><a href="#4"><i class="fa fa-image"></i> <em>Skills</em></a></li>
+            <li><a href="#5"><i class="fa fa-envelope"></i> <em>Contact</em></a></li>
+        </ul>
+    </nav>
+
+    <div class="slides">
+
+        <div class="slide" id="1">
+            <div class="content first-content">
+                <div class="container-fluid">
+                    <div class="col-md-3">
+                        <div class="author-image"><img src="img/my5.jpg" alt=""></div>
+                    </div>
+                    <div class="col-md-9">
+                        <h2>Jebin Joseph</h2>
+                        <p>Full Stack Web Developer web applications using Django, Flask, HTML, CSS,
+                            JavaScript, and modern frontend frameworks like Bootstrap and Tailwind CSS.</p>
+                        <div class="main-btn"><a href="#2">Read More</a></div>
+
+                        <div class="fb-btn">
+                            <ul class="fh5co-social-icons">
+                                <li>
+                                    <a href="https://www.linkedin.com/in/jebin-joseph-6ba428376/" target="_blank"
+                                        title="LinkedIn">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://github.com/Jebindevp" target="_blank" title="GitHub">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="img/Jebin.pdf" target="_blank" title="Resume">
+                                        <i class="fas fa-envelope"></i>
+                                    </a>
+                                </li>
+
+
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="slide" id="2">
+            <div class="content second-content">
+                <div class="container-fluid">
+                    <div class="col-md-6">
+                        <div class="left-content">
+                            <h2>About Us</h2>
+                            <h2>Hello There!</h2>
+                            <p>Name: Jebin Joseph <br>
+                                Profession: Full Stack Web Developer <br>
+                            </p>
+                            <p>Innovative and detail-oriented Full Stack Web Developer with hands-on experience in
+                                building
+                                scalable, secure, and responsive web applications using Django, Flask, HTML, CSS,
+                                JavaScript, and modern frontend frameworks like Bootstrap and Tailwind CSS. Proven
+                                ability
+                                to design end-to-end solutions.
+
+                                Highly passionate about using AI-powered tools to solve real-world problems—such as
+                                smart
+                                dashboards, automated marksheet generation, dynamic booking systems, and AI chatbots.
+                                Skilled at integrating REST APIs, creating custom admin dashboards, and implementing
+                                user
+                                authentication and secure data handling.
+
+                                Demonstrates strong problem-solving skills, clean code practices, and a commitment to
+                                continuous learning. Adept at working independently or in teams, managing projects from
+                                concept to deployment, and delivering intuitive user experiences across devices.</p>
+                            <div class="main-btn"><a href="#3">Read More</a></div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="right-image">
+                            <img src="img/aa1.webp" alt="">
+                        </div>
+                        <div class="social-icons">
+                            <!-- GitHub -->
+                            <a href="https://github.com/Jebindevp" target="_blank" class="github" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+
+                            <!-- Instagram -->
+                            <a href="" target="_blank" class="instagram"
+                                title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <!-- Gmail -->
+                            <a href="" class="gmail" title="Email Me">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+
+                            <!-- Resume PDF -->
+                            <a href="img/Jebin.pdf" target="_blank" class="resume" title="Resume">
+                                <i class="fas fa-file-alt"></i>
+                            </a>
+                        </div>
+<br><br>
+
+                        <div class="contact-links">
+                            <!-- Address -->
+                            <a href="#" title="Address"><i class="fas fa-map-marker-alt"></i> KanyaKumari, Tamil
+                                Nadu</a>
+
+                            <!-- Mobile -->
+                            <a href="tel:+919876543210" title="Mobile"><i class="fas fa-phone"></i> +91 9487851243</a>
+
+                            <!-- Gmail -->
+                            <a href="mailto:yourmail@gmail.com" title="Email"><i class="fas fa-envelope"></i> Email:
+                                jebin.developer@gmail.com</a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="slide" id="3">
+            <div class="content third-content">
+                <div class="container-fluid">
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="first-section">
+                                <div class="container-fluid">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="left-content">
+                                                <h2>Work Experience <br>Clovion Tech - 2025 - Current</h2>
+                                                <p> Web Developer <br>Successfully built 10+ live projects, including
+                                                    e-commerce platforms, school
+                                                    management systems, and ticket booking <br>Developed dynamic web
+                                                    applications using Django, HTML, CSS, JavaScript, and
+                                                    Bootstrap.</p>
+                                                <div class="main-btn"><a href="#4">Continue Reading</a></div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="right-image">
+                                                <img src="img/aa10.jpg  " alt="first service">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="second-section">
+                                <div class="container-fluid">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="left-image">
+                                                <img src="img/aa10.jpg" alt="second service">
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="right-content">
+                                                <h2>Internship <br>Clovion Tech( 2024 )</h2>
+                                                <p>Developed a full-stack E-commerce web application using Django, HTML,
+                                                    CSS,
+                                                    Bootstrap, and JavaScript. <br>Designed and implemented RESTful APIs
+                                                    using Django REST Framework and Flask
+                                                    for real-time data handling. <br>web applications using Django,
+                                                    HTML, CSS, JavaScript, and
+                                                    Bootstrap.</p>
+                                                <div class="main-btn"><a href="#4">Continue Reading</a></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="first-section">
+                                <div class="container-fluid">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="left-content">
+                                                <h2>Diploma Course <br>Moderator Gnanadason Polytechnic College- 2018 -
+                                                    2020</h2>
+                                                <p> Studied modern manufacturing techniques such as CNC machining,
+                                                    additive
+                                                    manufacturing (3D printing), and laser cutting.
+                                                    Hands-on lab experience with lathe, milling, and CNC equipmentz
+                                                    “Design and fabrication of a custom aluminum part
+                                                    using CNC and CAD tools.”</p>
+                                                <div class="main-btn"><a href="#4">Continue Reading</a></div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="right-image">
+                                                <img src="img/aa7.jpg" alt="first service">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="second-section">
+                                <div class="container-fluid">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="left-image">
+                                                <img src="img/aa9.avif" alt="second service">
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="right-content">
+                                                <h2>H S S Study<br>ST.JOSEPH`S HSS,MULAGUMOODU- 2017 - 2018</h2>
+                                                <p>Strong problem-solving and analytical thinking
+
+                                                    Scientific research and experimental skills
+
+                                                    Interdisciplinary knowledge combining Math and Life Sciences</p>
+                                                <div class="main-btn"><a href="#4">Continue Reading</a></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="slide" id="4">
+            <div class="content fourth-content">
+                <div class="container-fluid">
+                    <h2 class="section-title" style="color: white;">My Skills</h2>
+                    <div class="skills-grid">
+                        <div class="skill"><i class="fab fa-html5" title="HTML5"></i><span>HTML5</span></div>
+                        <div class="skill"><i class="fab fa-css3-alt" title="CSS3"></i><span>CSS3</span></div>
+                        <div class="skill"><i class="fab fa-bootstrap" title="Bootstrap 5"></i><span>Bootstrap 5</span>
+                        </div>
+                        <div class="skill"><i class="fab fa-js-square" title="JavaScript"></i><span>JavaScript</span>
+                        </div>
+                        <div class="skill"><i class="fab fa-python" title="Python"></i><span>Python</span></div>
+                        <div class="skill"><i class="fas fa-feather" title="Flask"></i><span>Flask</span></div>
+                        <div class="skill"><i class="fas fa-leaf" title="Django"></i><span>Django</span></div>
+                        <div class="skill"><i class="fas fa-plug" title="REST API"></i><span>API</span></div>
+                        <div class="skill"><i class="fab fa-react" title="React"></i><span>React</span></div>
+                        <div class="skill">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
+                                alt="Tailwind CSS" class="tailwind-icon">
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </div>
+            
+                </div>
+            </div>
+        </div>
+
+
+        <div class="slide" id="5">
+            <div class="content fifth-content">
+                <div class="container-fluid">
+                    <div class="row contact-section">
+                        <!-- Map -->
+                        <div class="col-md-6 map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6015.211823612001!2d77.28677668082871!3d8.258252200116434!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04f8b32e89d349%3A0x33b8e898cf7057df!2sMulagumoodu%2C%20Tamil%20Nadu%20629167!5e1!3m2!1sen!2sin!4v1755247954564!5m2!1sen!2sin"
+                                allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+
+                        <!-- Contact Form -->
+                        <div class="col-md-6">
+                            <form id="contact" action="#" method="post">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <input name="name" type="text" class="form-control" placeholder="Your name..."
+                                            required>
+                                    </div>
+                                    <div class="col-12">
+                                        <input name="email" type="email" class="form-control"
+                                            placeholder="Your email..." required>
+                                    </div>
+                                    <div class="col-12">
+                                        <input name="subject" type="text" class="form-control" placeholder="Subject..."
+                                            required>
+                                    </div>
+                                    <div class="col-12">
+                                        <textarea name="message" rows="6" class="form-control"
+                                            placeholder="Your message..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" id="" class="btn-send">Send Now</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div class="content">
+            <p> 2025. Designed by Jebindevp
+                <a href="https://github.com/Jebindevp" target="_blank">Github</a>
+                <a href="https://github.com/Jebindevp" target="_blank">Click Here </a>
+            </p>
+        </div>
+    </div>
+
+
+    <script src="../../ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="js/vendor/jquery-1.11.2.min.js"><\/script>')</script>
+
+    <script src="js/vendor/bootstrap.min.js"></script>
+
+    <script src="js/datepicker.js"></script>
+    <script src="js/plugins.js"></script>
+    <script src="js/main.js"></script>
+
+    <script src="../../ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+
+
+
+            // navigation click actions 
+            $('.scroll-link').on('click', function (event) {
+                event.preventDefault();
+                var sectionID = $(this).attr("data-id");
+                scrollToID('#' + sectionID, 750);
+            });
+            // scroll to top action
+            $('.scroll-top').on('click', function (event) {
+                event.preventDefault();
+                $('html, body').animate({ scrollTop: 0 }, 'slow');
+            });
+            // mobile nav toggle
+            $('#nav-toggle').on('click', function (event) {
+                event.preventDefault();
+                $('#main-nav').toggleClass("open");
+            });
+        });
+        // scroll function
+        function scrollToID(id, speed) {
+            var offSet = 0;
+            var targetOffset = $(id).offset().top - offSet;
+            var mainNav = $('#main-nav');
+            $('html,body').animate({ scrollTop: targetOffset }, speed);
+            if (mainNav.hasClass("open")) {
+                mainNav.css("height", "1px").removeClass("in").addClass("collapse");
+                mainNav.removeClass("open");
+            }
+        }
+        if (typeof console === "undefined") {
+            console = {
+                log: function () { }
+            };
+        }
+    </script>
+
+    <script>
+        (function () {
+            var els = document.querySelectorAll('.right-image');
+            if (!('IntersectionObserver' in window)) {
+                els.forEach(function (el) { el.classList.add('in-view'); });
+                return;
+            }
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('in-view');
+                        io.unobserve(e.target);
+                    }
+                });
+            }, { threshold: 0.3 });
+            els.forEach(function (el) { io.observe(el); });
+        })();
+    </script>
+
+</body>
+
+<!-- Mirrored from themewagon.github.io/moonlight/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 09 Aug 2025 11:10:45 GMT -->
+
+</html>
